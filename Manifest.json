@@ -1,0 +1,11 @@
+{
+  "name": "FF හැක් පැනල්",
+  "short_name": "FF Panel",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0E0E10",
+  "theme_color": "#FF5722",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
